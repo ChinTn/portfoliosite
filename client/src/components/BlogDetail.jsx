@@ -132,9 +132,7 @@ const BlogDetail = () => {
               {blog.title}
             </h1>
             
-            <p className="text-text-main/70 text-lg mb-4">
-              {blog.description || 'Everything I learned building and publishing this project, mistakes included.'}
-            </p>
+            
             
             <div className="flex items-center gap-4 text-sm font-medium text-text-dim">
               <span className="text-text-main/90">
